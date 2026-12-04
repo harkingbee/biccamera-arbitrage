@@ -1,0 +1,17 @@
+============================================================
+  GitHub統合版 ビックカメラ夏物スキャン
+============================================================
+実施: 2026-12-04 10:30:32
+対象: 30件
+GitHub: take-kun/mercapi + Yahoo Auction軽量
+条件: 利益率10%+件数3件+保守的中央値
+利益あり: 9件
+
+【利益額TOP5】
+  1. RHYTHM リズム　モバイルハンディファン Silky Wind Mobi ¥7,758 (72.17%) 9ZF042RH08  mercapi10750x39 yahooNonex0
+  2. RHYTHM リズム　モバイルハンディファン Silky Wind Mobi ¥7,758 (72.17%) 9ZF042RH84  mercapi10750x48 yahooNonex0
+  3. RHYTHM リズム　モバイルハンディファン Silky Wind Mobi ¥7,524 (71.73%) 9ZF042RH38  mercapi10490x16 yahooNonex0
+  4. RHYTHM リズム　モバイルハンディファン Silky Wind Mobi ¥7,083 (70.83%) 9ZF042RH82  mercapi10000x12 yahooNonex0
+  5. シャープ　SHARP　「除湿機用】脱臭フィルター　FZ-D10DF ¥5,638 (59.0%) FZ-D10DF  mercapi9555x120 yahooNonex0
+
+============================================================
